@@ -1,0 +1,1988 @@
+{
+  "CUST-0001": {
+    "customer_id": "CUST-0001",
+    "name": "Taylor Smith",
+    "home_city": "Bangalore",
+    "home_country": "India",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "entertainment",
+        "amount": 44.21
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "utilities",
+        "amount": 39.78
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "groceries",
+        "amount": 41.7
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "utilities",
+        "amount": 22.56
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "entertainment",
+        "amount": 214.88
+      }
+    ]
+  },
+  "CUST-0002": {
+    "customer_id": "CUST-0002",
+    "name": "Liam Kim",
+    "home_city": "London",
+    "home_country": "UK",
+    "member_since": "2023",
+    "transactions": [
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "dining",
+        "amount": 109.25
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "dining",
+        "amount": 44.07
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 27.52
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 61.43
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 113.51
+      }
+    ]
+  },
+  "CUST-0003": {
+    "customer_id": "CUST-0003",
+    "name": "Noah Lee",
+    "home_city": "Denver",
+    "home_country": "USA",
+    "member_since": "2016",
+    "transactions": [
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "utilities",
+        "amount": 532.99
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "dining",
+        "amount": 427.17
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "dining",
+        "amount": 467.24
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "dining",
+        "amount": 521.89
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "travel",
+        "amount": 386.88
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "electronics",
+        "amount": 222.83
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 562.94
+      }
+    ]
+  },
+  "CUST-0004": {
+    "customer_id": "CUST-0004",
+    "name": "Morgan Rossi",
+    "home_city": "Mumbai",
+    "home_country": "India",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "electronics",
+        "amount": 297.01
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "utilities",
+        "amount": 77.59
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "shopping",
+        "amount": 236.16
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "groceries",
+        "amount": 244.44
+      }
+    ]
+  },
+  "CUST-0005": {
+    "customer_id": "CUST-0005",
+    "name": "Jordan Garcia",
+    "home_city": "Manchester",
+    "home_country": "UK",
+    "member_since": "2017",
+    "transactions": [
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "travel",
+        "amount": 246.44
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "dining",
+        "amount": 169.95
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 330.3
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "travel",
+        "amount": 540.23
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "dining",
+        "amount": 598.44
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "travel",
+        "amount": 68.18
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 104.41
+      }
+    ]
+  },
+  "CUST-0006": {
+    "customer_id": "CUST-0006",
+    "name": "Ava Kim",
+    "home_city": "Sydney",
+    "home_country": "Australia",
+    "member_since": "2020",
+    "transactions": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "travel",
+        "amount": 642.0
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "groceries",
+        "amount": 821.14
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "utilities",
+        "amount": 904.79
+      }
+    ]
+  },
+  "CUST-0007": {
+    "customer_id": "CUST-0007",
+    "name": "Fatima Nguyen",
+    "home_city": "Denver",
+    "home_country": "USA",
+    "member_since": "2018",
+    "transactions": [
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 1052.89
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "utilities",
+        "amount": 917.93
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "groceries",
+        "amount": 1046.56
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 616.58
+      }
+    ]
+  },
+  "CUST-0008": {
+    "customer_id": "CUST-0008",
+    "name": "Elena Khan",
+    "home_city": "Toronto",
+    "home_country": "Canada",
+    "member_since": "2024",
+    "transactions": [
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "travel",
+        "amount": 17.63
+      },
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "shopping",
+        "amount": 123.91
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "dining",
+        "amount": 133.53
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 80.61
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "shopping",
+        "amount": 86.92
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "entertainment",
+        "amount": 79.16
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "electronics",
+        "amount": 86.24
+      }
+    ]
+  },
+  "CUST-0009": {
+    "customer_id": "CUST-0009",
+    "name": "Riley Rossi",
+    "home_city": "Munich",
+    "home_country": "Germany",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 395.18
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "utilities",
+        "amount": 279.12
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "groceries",
+        "amount": 212.78
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "dining",
+        "amount": 359.24
+      }
+    ]
+  },
+  "CUST-0010": {
+    "customer_id": "CUST-0010",
+    "name": "Sam Garcia",
+    "home_city": "Denver",
+    "home_country": "USA",
+    "member_since": "2018",
+    "transactions": [
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "groceries",
+        "amount": 84.41
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "travel",
+        "amount": 43.92
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "utilities",
+        "amount": 92.79
+      }
+    ]
+  },
+  "CUST-0011": {
+    "customer_id": "CUST-0011",
+    "name": "Mia Nguyen",
+    "home_city": "Sydney",
+    "home_country": "Australia",
+    "member_since": "2016",
+    "transactions": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "travel",
+        "amount": 62.83
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "shopping",
+        "amount": 113.43
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "entertainment",
+        "amount": 28.29
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "electronics",
+        "amount": 123.08
+      }
+    ]
+  },
+  "CUST-0012": {
+    "customer_id": "CUST-0012",
+    "name": "Riley Garcia",
+    "home_city": "London",
+    "home_country": "UK",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "dining",
+        "amount": 345.08
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 540.11
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 131.02
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 1005.69
+      },
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "shopping",
+        "amount": 1020.7
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "travel",
+        "amount": 585.41
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 210.09
+      }
+    ]
+  },
+  "CUST-0013": {
+    "customer_id": "CUST-0013",
+    "name": "Wei Patel",
+    "home_city": "Munich",
+    "home_country": "Germany",
+    "member_since": "2023",
+    "transactions": [
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 1194.58
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 591.71
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "dining",
+        "amount": 1162.92
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "utilities",
+        "amount": 87.23
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "groceries",
+        "amount": 707.25
+      }
+    ]
+  },
+  "CUST-0014": {
+    "customer_id": "CUST-0014",
+    "name": "Sofia Khan",
+    "home_city": "Sao Paulo",
+    "home_country": "Brazil",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "groceries",
+        "amount": 95.33
+      },
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "dining",
+        "amount": 69.51
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "dining",
+        "amount": 93.15
+      }
+    ]
+  },
+  "CUST-0015": {
+    "customer_id": "CUST-0015",
+    "name": "Jordan Nguyen",
+    "home_city": "Mumbai",
+    "home_country": "India",
+    "member_since": "2018",
+    "transactions": [
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "entertainment",
+        "amount": 433.97
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "travel",
+        "amount": 91.56
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "travel",
+        "amount": 199.96
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "groceries",
+        "amount": 20.45
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "utilities",
+        "amount": 597.72
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "dining",
+        "amount": 310.94
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "electronics",
+        "amount": 530.31
+      }
+    ]
+  },
+  "CUST-0016": {
+    "customer_id": "CUST-0016",
+    "name": "Fatima Khan",
+    "home_city": "Berlin",
+    "home_country": "Germany",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "shopping",
+        "amount": 397.58
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "shopping",
+        "amount": 339.44
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "dining",
+        "amount": 169.71
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 338.64
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "utilities",
+        "amount": 138.22
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 386.03
+      }
+    ]
+  },
+  "CUST-0017": {
+    "customer_id": "CUST-0017",
+    "name": "Mia Muller",
+    "home_city": "Madrid",
+    "home_country": "Spain",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "shopping",
+        "amount": 52.35
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "shopping",
+        "amount": 32.66
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "entertainment",
+        "amount": 74.65
+      }
+    ]
+  },
+  "CUST-0018": {
+    "customer_id": "CUST-0018",
+    "name": "Alex Lee",
+    "home_city": "Madrid",
+    "home_country": "Spain",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "shopping",
+        "amount": 120.23
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "travel",
+        "amount": 51.32
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "shopping",
+        "amount": 292.08
+      }
+    ]
+  },
+  "CUST-0019": {
+    "customer_id": "CUST-0019",
+    "name": "Elena Garcia",
+    "home_city": "Sao Paulo",
+    "home_country": "Brazil",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "utilities",
+        "amount": 134.36
+      },
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "utilities",
+        "amount": 116.18
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 36.94
+      },
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "dining",
+        "amount": 133.99
+      }
+    ]
+  },
+  "CUST-0020": {
+    "customer_id": "CUST-0020",
+    "name": "Carlos Nguyen",
+    "home_city": "Toronto",
+    "home_country": "Canada",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "entertainment",
+        "amount": 78.24
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "shopping",
+        "amount": 290.35
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "travel",
+        "amount": 219.55
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "shopping",
+        "amount": 148.14
+      }
+    ]
+  },
+  "CUST-0021": {
+    "customer_id": "CUST-0021",
+    "name": "Riley Nguyen",
+    "home_city": "Bangalore",
+    "home_country": "India",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "shopping",
+        "amount": 178.29
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "travel",
+        "amount": 412.52
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "electronics",
+        "amount": 564.45
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "electronics",
+        "amount": 119.46
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 78.42
+      }
+    ]
+  },
+  "CUST-0022": {
+    "customer_id": "CUST-0022",
+    "name": "Carlos Nguyen",
+    "home_city": "Berlin",
+    "home_country": "Germany",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "utilities",
+        "amount": 40.66
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "travel",
+        "amount": 15.23
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "entertainment",
+        "amount": 112.12
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 41.6
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 139.3
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 129.48
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "electronics",
+        "amount": 83.46
+      }
+    ]
+  },
+  "CUST-0023": {
+    "customer_id": "CUST-0023",
+    "name": "Noah Muller",
+    "home_city": "Berlin",
+    "home_country": "Germany",
+    "member_since": "2016",
+    "transactions": [
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 283.0
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "dining",
+        "amount": 190.42
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "utilities",
+        "amount": 252.61
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "dining",
+        "amount": 137.52
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 106.84
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "entertainment",
+        "amount": 75.9
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "shopping",
+        "amount": 224.75
+      }
+    ]
+  },
+  "CUST-0024": {
+    "customer_id": "CUST-0024",
+    "name": "Sofia Kim",
+    "home_city": "Manchester",
+    "home_country": "UK",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 46.71
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 41.88
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "dining",
+        "amount": 147.83
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 24.83
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "entertainment",
+        "amount": 92.72
+      }
+    ]
+  },
+  "CUST-0025": {
+    "customer_id": "CUST-0025",
+    "name": "Noah Garcia",
+    "home_city": "Paris",
+    "home_country": "France",
+    "member_since": "2016",
+    "transactions": [
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "shopping",
+        "amount": 118.96
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "travel",
+        "amount": 44.54
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "entertainment",
+        "amount": 84.92
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "dining",
+        "amount": 138.86
+      }
+    ]
+  },
+  "CUST-0026": {
+    "customer_id": "CUST-0026",
+    "name": "Casey Patel",
+    "home_city": "Paris",
+    "home_country": "France",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "category": "travel",
+        "amount": 373.4
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "utilities",
+        "amount": 264.64
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "dining",
+        "amount": 450.04
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "electronics",
+        "amount": 454.79
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "electronics",
+        "amount": 463.0
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "entertainment",
+        "amount": 154.96
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "entertainment",
+        "amount": 182.15
+      }
+    ]
+  },
+  "CUST-0027": {
+    "customer_id": "CUST-0027",
+    "name": "Carlos Rossi",
+    "home_city": "Berlin",
+    "home_country": "Germany",
+    "member_since": "2018",
+    "transactions": [
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "travel",
+        "amount": 212.78
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "groceries",
+        "amount": 133.24
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "travel",
+        "amount": 133.5
+      }
+    ]
+  },
+  "CUST-0028": {
+    "customer_id": "CUST-0028",
+    "name": "Ava Nguyen",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2017",
+    "transactions": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "shopping",
+        "amount": 92.72
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "electronics",
+        "amount": 55.31
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "shopping",
+        "amount": 71.57
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "utilities",
+        "amount": 122.98
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "travel",
+        "amount": 44.62
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "groceries",
+        "amount": 67.5
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "shopping",
+        "amount": 69.58
+      }
+    ]
+  },
+  "CUST-0029": {
+    "customer_id": "CUST-0029",
+    "name": "Liam Khan",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2020",
+    "transactions": [
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "utilities",
+        "amount": 104.5
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "travel",
+        "amount": 33.32
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "groceries",
+        "amount": 50.12
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "travel",
+        "amount": 59.12
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "travel",
+        "amount": 52.56
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "category": "electronics",
+        "amount": 127.71
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 87.82
+      }
+    ]
+  },
+  "CUST-0030": {
+    "customer_id": "CUST-0030",
+    "name": "Jordan Smith",
+    "home_city": "London",
+    "home_country": "UK",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 192.08
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "travel",
+        "amount": 205.8
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "dining",
+        "amount": 147.53
+      }
+    ]
+  },
+  "CUST-0031": {
+    "customer_id": "CUST-0031",
+    "name": "Elena Khan",
+    "home_city": "Sydney",
+    "home_country": "Australia",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "dining",
+        "amount": 145.24
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "groceries",
+        "amount": 140.4
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "travel",
+        "amount": 68.55
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "groceries",
+        "amount": 94.93
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "dining",
+        "amount": 28.76
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "shopping",
+        "amount": 107.37
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "shopping",
+        "amount": 147.82
+      }
+    ]
+  },
+  "CUST-0032": {
+    "customer_id": "CUST-0032",
+    "name": "Ethan Nguyen",
+    "home_city": "Berlin",
+    "home_country": "Germany",
+    "member_since": "2023",
+    "transactions": [
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "electronics",
+        "amount": 16.71
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "travel",
+        "amount": 29.25
+      },
+      {
+        "city": "Bangalore",
+        "country": "India",
+        "category": "shopping",
+        "amount": 77.06
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "category": "dining",
+        "amount": 114.06
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 124.11
+      }
+    ]
+  },
+  "CUST-0033": {
+    "customer_id": "CUST-0033",
+    "name": "Mia Patel",
+    "home_city": "Sydney",
+    "home_country": "Australia",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "dining",
+        "amount": 500.98
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "travel",
+        "amount": 157.66
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "utilities",
+        "amount": 405.89
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "travel",
+        "amount": 512.81
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "dining",
+        "amount": 222.57
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "electronics",
+        "amount": 529.99
+      }
+    ]
+  },
+  "CUST-0034": {
+    "customer_id": "CUST-0034",
+    "name": "Alex Rossi",
+    "home_city": "Madrid",
+    "home_country": "Spain",
+    "member_since": "2018",
+    "transactions": [
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "travel",
+        "amount": 80.96
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "entertainment",
+        "amount": 79.27
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "travel",
+        "amount": 122.05
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "dining",
+        "amount": 69.59
+      }
+    ]
+  },
+  "CUST-0035": {
+    "customer_id": "CUST-0035",
+    "name": "Grace Silva",
+    "home_city": "Manchester",
+    "home_country": "UK",
+    "member_since": "2023",
+    "transactions": [
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "entertainment",
+        "amount": 336.98
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "travel",
+        "amount": 173.49
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "groceries",
+        "amount": 436.95
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "entertainment",
+        "amount": 328.48
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "dining",
+        "amount": 127.05
+      },
+      {
+        "city": "Manchester",
+        "country": "UK",
+        "category": "electronics",
+        "amount": 438.88
+      }
+    ]
+  },
+  "CUST-0036": {
+    "customer_id": "CUST-0036",
+    "name": "Fatima Lee",
+    "home_city": "Mumbai",
+    "home_country": "India",
+    "member_since": "2016",
+    "transactions": [
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "dining",
+        "amount": 191.83
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "dining",
+        "amount": 175.47
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "electronics",
+        "amount": 422.99
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "shopping",
+        "amount": 455.38
+      }
+    ]
+  },
+  "CUST-0037": {
+    "customer_id": "CUST-0037",
+    "name": "Alex Kim",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2016",
+    "transactions": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "electronics",
+        "amount": 233.47
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "shopping",
+        "amount": 581.11
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "travel",
+        "amount": 597.72
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 78.53
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "utilities",
+        "amount": 1139.71
+      }
+    ]
+  },
+  "CUST-0038": {
+    "customer_id": "CUST-0038",
+    "name": "Taylor Rossi",
+    "home_city": "London",
+    "home_country": "UK",
+    "member_since": "2023",
+    "transactions": [
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "travel",
+        "amount": 143.4
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 182.73
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 191.99
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "entertainment",
+        "amount": 43.28
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "entertainment",
+        "amount": 75.14
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "dining",
+        "amount": 83.36
+      }
+    ]
+  },
+  "CUST-0039": {
+    "customer_id": "CUST-0039",
+    "name": "Morgan Smith",
+    "home_city": "Denver",
+    "home_country": "USA",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "travel",
+        "amount": 360.14
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 350.02
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "groceries",
+        "amount": 829.55
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "shopping",
+        "amount": 755.69
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "dining",
+        "amount": 518.79
+      },
+      {
+        "city": "Denver",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 191.55
+      }
+    ]
+  },
+  "CUST-0040": {
+    "customer_id": "CUST-0040",
+    "name": "Casey Lee",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "utilities",
+        "amount": 228.45
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "electronics",
+        "amount": 140.16
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "electronics",
+        "amount": 214.42
+      }
+    ]
+  },
+  "CUST-0041": {
+    "customer_id": "CUST-0041",
+    "name": "Ethan Patel",
+    "home_city": "Madrid",
+    "home_country": "Spain",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "travel",
+        "amount": 114.16
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "groceries",
+        "amount": 27.33
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "shopping",
+        "amount": 92.65
+      },
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "category": "entertainment",
+        "amount": 125.89
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "shopping",
+        "amount": 117.1
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "entertainment",
+        "amount": 74.7
+      }
+    ]
+  },
+  "CUST-0042": {
+    "customer_id": "CUST-0042",
+    "name": "Grace Nguyen",
+    "home_city": "Toronto",
+    "home_country": "Canada",
+    "member_since": "2023",
+    "transactions": [
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "travel",
+        "amount": 60.0
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "shopping",
+        "amount": 36.71
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "travel",
+        "amount": 53.91
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "shopping",
+        "amount": 89.26
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "electronics",
+        "amount": 49.07
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "shopping",
+        "amount": 69.56
+      }
+    ]
+  },
+  "CUST-0043": {
+    "customer_id": "CUST-0043",
+    "name": "Alex Rossi",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "utilities",
+        "amount": 443.71
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 538.82
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "electronics",
+        "amount": 665.83
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "entertainment",
+        "amount": 589.38
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 736.51
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "dining",
+        "amount": 383.24
+      }
+    ]
+  },
+  "CUST-0044": {
+    "customer_id": "CUST-0044",
+    "name": "Ava Lee",
+    "home_city": "Madrid",
+    "home_country": "Spain",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "groceries",
+        "amount": 102.44
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "entertainment",
+        "amount": 54.4
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "category": "travel",
+        "amount": 127.69
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "travel",
+        "amount": 89.42
+      }
+    ]
+  },
+  "CUST-0045": {
+    "customer_id": "CUST-0045",
+    "name": "Omar Rossi",
+    "home_city": "London",
+    "home_country": "UK",
+    "member_since": "2022",
+    "transactions": [
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 130.35
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "shopping",
+        "amount": 83.54
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "electronics",
+        "amount": 113.02
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 149.85
+      }
+    ]
+  },
+  "CUST-0046": {
+    "customer_id": "CUST-0046",
+    "name": "Casey Patel",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "utilities",
+        "amount": 919.0
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "electronics",
+        "amount": 1045.48
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "category": "utilities",
+        "amount": 468.82
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "travel",
+        "amount": 66.72
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 1097.41
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 953.99
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "dining",
+        "amount": 601.96
+      }
+    ]
+  },
+  "CUST-0047": {
+    "customer_id": "CUST-0047",
+    "name": "Sofia Kim",
+    "home_city": "Toronto",
+    "home_country": "Canada",
+    "member_since": "2020",
+    "transactions": [
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "travel",
+        "amount": 28.46
+      },
+      {
+        "city": "Chicago",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 34.46
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "dining",
+        "amount": 25.1
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "electronics",
+        "amount": 60.71
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "entertainment",
+        "amount": 25.84
+      }
+    ]
+  },
+  "CUST-0048": {
+    "customer_id": "CUST-0048",
+    "name": "Ethan Nguyen",
+    "home_city": "Tokyo",
+    "home_country": "Japan",
+    "member_since": "2015",
+    "transactions": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "groceries",
+        "amount": 746.69
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 1106.3
+      },
+      {
+        "city": "Singapore",
+        "country": "Singapore",
+        "category": "groceries",
+        "amount": 529.26
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "entertainment",
+        "amount": 849.11
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "category": "dining",
+        "amount": 837.39
+      }
+    ]
+  },
+  "CUST-0049": {
+    "customer_id": "CUST-0049",
+    "name": "Carlos Smith",
+    "home_city": "Chicago",
+    "home_country": "USA",
+    "member_since": "2019",
+    "transactions": [
+      {
+        "city": "Chicago",
+        "country": "USA",
+        "category": "dining",
+        "amount": 157.86
+      },
+      {
+        "city": "Chicago",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 478.62
+      },
+      {
+        "city": "Chicago",
+        "country": "USA",
+        "category": "groceries",
+        "amount": 371.55
+      },
+      {
+        "city": "Chicago",
+        "country": "USA",
+        "category": "entertainment",
+        "amount": 155.89
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "category": "dining",
+        "amount": 284.77
+      }
+    ]
+  },
+  "CUST-0050": {
+    "customer_id": "CUST-0050",
+    "name": "Wei Smith",
+    "home_city": "Paris",
+    "home_country": "France",
+    "member_since": "2021",
+    "transactions": [
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "dining",
+        "amount": 58.21
+      },
+      {
+        "city": "Mumbai",
+        "country": "India",
+        "category": "electronics",
+        "amount": 388.78
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "electronics",
+        "amount": 282.25
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "travel",
+        "amount": 514.2
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "travel",
+        "amount": 349.57
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "category": "entertainment",
+        "amount": 187.71
+      }
+    ]
+  }
+}
